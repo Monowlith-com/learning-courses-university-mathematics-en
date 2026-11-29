@@ -2,9 +2,9 @@
 document_id: university_mathematics_en:sources
 series_id: university_mathematics_en:_index
 series_part: 83
-document_version: 0.1.7
+document_version: 0.1.8
 created: '2026-11-18'
-updated: '2026-11-28'
+updated: '2026-11-29'
 title: Sources
 author: Stephan Kühn
 document_type: Supporting material
@@ -55,7 +55,7 @@ External sources are listed separately for each course. Lesson pages and navigat
 
 7.  [M4-L4 – Elective: Formal verification, type theory and proof assistants](30-M04-L04.md)
     - [Lean 4 Reference Manual](https://lean-lang.org/doc/reference/latest/){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · Thematic relevance to lesson: S8: A tiny Lean proof (overview/metadata page) · Last accessed: 2026-11-22
-    - [Theorem Proving in Lean 4, chapter on propositions and proofs](https://lean-lang.org/theorem_proving_in_lean4/Propositions-and-Proofs/){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · Thematic relevance to lesson: S8: A tiny Lean proof (overview/metadata page) · Last accessed: 2026-11-22
+    - [Theorem Proving in Lean 4, chapter on propositions and proofs](https://lean-lang.org/theorem_proving_in_lean4/Propositions-and-Proofs/){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · Thematic relevance to lesson: S8: A tiny Lean proof (overview/metadata page) · Last accessed: 2026-11-22 · Also used in: [Introduction](10-Introduction.md)
 
 8.  [M4-L5 – Elective: Modern cryptography and post-quantum methods](30-M04-L05.md)
     - [NIST – FIPS 203, ML-KEM](https://csrc.nist.gov/pubs/fips/203/final){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · Thematic relevance to lesson: S8: Current post-quantum standards: three different tasks (publication overview; normative annex not reviewed) · Last accessed: 2026-11-22
@@ -159,3 +159,8 @@ Note on the Lean 4 reference already listed above in [M4-L4](30-M04-L04.md): the
 - [TU Berlin, programme structure and profile areas](https://www.tu.berlin/math/studienberatung/studiengaenge/masterstudiengaenge/mathematik-msc) · Existing reference in [A6](40-A06.md) · Current access and content verification not documented.
 - [TU Berlin, M.Sc. Computer Science](https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/computer-science-informatik-m-sc) · Existing reference in [A7](40-A07.md) · Current access and content verification not documented.
 - [TU Berlin, Mathematics M.Sc.](https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/mathematik-m-sc) · Existing reference in [A6](40-A06.md) · Current access and content verification not documented.
+
+## References for the introduction {#S3}
+
+- [University of St Andrews, MacTutor – A history of the calculus](https://mathshistory.st-andrews.ac.uk/HistTopics/The_rise_of_calculus/) · History of calculus: Archimedes, Newton, Leibniz, Cauchy · Last accessed: 2026-11-29 · Content verified: 2026-11-29 · [Introduction](10-Introduction.md)
+- [MIT Department of Mathematics – Research](https://math.mit.edu/research/) · Pure and applied mathematics, research areas · Last accessed: 2026-11-29 · Content verified: 2026-11-29 · [Introduction](10-Introduction.md)
