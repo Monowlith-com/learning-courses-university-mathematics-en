@@ -100,8 +100,8 @@ The following classification provides an **educational learning path**; it is no
 
 Official module handbooks or university study programme pages, as of 10 November 2026. The classification reflects our interpretation, not a statement by the respective university about this learning course.
 
-- [University of Bonn – Bachelor’s programme in Mathematics](https://www.mathematics.uni-bonn.de/studium/de/studiengaenge/bachelorstudiengang-mathematik){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"}
-- [University of Bonn – Master’s programme in Mathematics](https://www.mathematics.uni-bonn.de/studium/de/studiengaenge/masterstudiengang-mathematics){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"}
+- [University of Bonn – Bachelor’s programme in Mathematics](https://www.mathematics.uni-bonn.de/studium/de/studiengaenge/bachelorstudiengang-mathematik){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · Official degree-programme overview; orientation for the course’s level classification, not universal requirements · Last accessed: 2026-11-22
+- [University of Bonn – Master’s programme in Mathematics](https://www.mathematics.uni-bonn.de/studium/de/studiengaenge/masterstudiengang-mathematics){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · Official degree-programme overview; orientation for the course’s level classification, not universal requirements · Last accessed: 2026-11-22
 
 ::: {#wahl-und-anwendungslektionen-v01129 .section}
 ## Further optional subject-specific applications {#S6}
